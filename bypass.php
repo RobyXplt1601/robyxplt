@@ -227,4 +227,11 @@ class Pwn {
 
     static function str2ptr($str, $p = 0, $n = 8) {
         $address = 0;
-        for($j = $n 
+        for($j = $n - 1; $j >= 0; $j--) {
+            $address <<= 8;
+            $address |= ord($str[$p + $j]);
+        }
+        return $address;
+    }
+}
+?>
