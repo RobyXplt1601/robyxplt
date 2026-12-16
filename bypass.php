@@ -1,5 +1,4 @@
-ÿØÿà JFIF ,,  ÿí.Photoshop 3.0 8BIM     Z %G  àÄ 8BIM%     ó›ùÂí›£Žw4ÜàŒÿ•š8BIM:     {           
-    JFIF   ICC_PROFILE 0mntrRGB XYZ   acsp   - desc $rXYZgXYZ(bXYZ wtptPrTRCd(gTRCd(bTRCd(cprt <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
